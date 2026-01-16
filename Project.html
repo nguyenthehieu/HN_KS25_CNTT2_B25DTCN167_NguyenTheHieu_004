@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quán Cà Phê Sáng</title>
+</head>
+<style>
+     * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+    header {
+        text-align: center;
+        padding: 100px ;
+        padding-top: 100px;
+        background-color: #7b593f;
+        color: rgb(255, 235, 85);
+        font-size: 25px;
+    }
+    header p{
+        color: rgb(255, 237, 176); 
+        font-size: 20px;
+        margin-top: 10px;
+        margin-bottom: 20px;
+        font-style: italic;
+    }
+    header h3{
+        color: white;
+        background-color: rgb(255, 100, 44);
+        border-radius: 50px;
+        font-size: 20px;
+        margin-left: 450px;
+        margin-right: 450px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        font-size: 18px;
+    }
+    header h3:hover{
+        background-color: rgb(213, 57, 0);
+        transition: 0.5s;
+        transform: 20px;
+        padding-top: 25px;
+        padding-left: 25px;
+        padding-right: 25px;
+        transition-timing-function:ease-in-out;
+    }
+    .cfb, .bxsg{
+        background-color: rgb(255, 254, 220);
+        border: 2px solid rgb(255, 173, 21);
+        border-radius: 15px;
+        margin: 30px;
+        margin-left: 275px;
+        margin-right: 275px;
+        padding: 30px;
+        font-size: 20px;
+    }
+    .cfb h2 {
+        color: rgb(167, 0, 0);
+        padding-bottom: 15px;
+    }
+    .cfb p {
+        padding-bottom: 15px;
+        font-size: 15px;
+    }
+    .special1 {
+        background-color: rgba(255, 168, 168, 0.682);
+        border-left: 5px solid rgb(199, 46, 46);
+        border-radius: 5px;
+        padding: 15px 5px 15px 5px;
+    }
+    .bxsg h2 {
+        color: rgb(167, 0, 0);
+        padding-bottom: 15px;
+    }
+    .bxsg p {
+        padding-bottom: 15px;
+        font-size: 15px;
+    }
+    .bxsg {
+        text-align: right;
+    }
+    .special2 {
+        background-color: rgba(255, 168, 168, 0.682);
+        border-right: 5px solid rgb(199, 46, 46);
+        border-radius: 5px;
+        padding: 15px 5px 15px 5px;
+    }
+    .introduce:hover {
+        transition: 0.4s;
+        transform:scale(30deg)
+    }
+    .title{
+        text-align: center;
+        padding: 20px;
+    }
+    table {
+        text-align: left;
+        border: 2px solid orange;
+        border-radius: 10px;
+        background-color: rgba(255, 230, 184, 0.493);
+        margin-left: 275px;
+        margin-bottom: 25px
+    }
+    th{
+        background-color: orange;
+        color: white;
+        padding: 10px 200px 10px 10px;
+    }
+    td {
+        padding: 10px;
+        border-bottom: 0.5px solid rgba(255, 187, 61, 0.559);
+    }
+    .price{
+        font-weight: bold;
+        color: orangered;
+    }
+    .ngang:hover {
+        background-color: rgba(255, 137, 46, 0.659);
+    }
+    .lone{
+        background-color: rgba(255, 128, 82, 0.874);
+        color: white;
+        border-radius: 15px;
+        text-align: center;
+        font-weight: lighter;
+        font-style: italic;
+        padding: 25px;
+        margin-left: 275px;
+        margin-right: 275px;
+    }
+    .hotline {
+        border: 2px solid orange;
+        border-radius: 15px;
+        margin-left: 275px;
+        margin-right: 275px;
+        margin-bottom: 30px;
+        padding: 20px;
+        background-color:rgba(255, 248, 184, 0.411) ;
+    }
+    .title2 h1{
+        color: rgb(149, 0, 0);
+    }
+    .title2 p{
+        padding: 10px;
+    }
+    .cell1{
+        background-color: rgba(255, 242, 174, 0.76);
+        border-radius: 15px;
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+    .cell1 strong{
+        color: rgb(255, 74, 29);
+    }
+    .cell1:hover{
+        border: 2px solid orange;
+        transition: 0.4s;
+        margin: 0 -10px 10px 10px;
+        background-color: rgba(255, 215, 84, 0.76) ;
+    }
+    .cell2{
+        background-color: rgba(255, 242, 174, 0.76);
+        border-radius: 15px;
+        padding: 10px;
+    }
+    .cell2 strong{
+        color: rgb(255, 74, 29);
+    }
+    .cell2:hover{
+        border: 2px solid orange;
+        transition: 0.4s;
+        margin: 0 -10px 0px 10px;
+        background-color: rgba(255, 215, 84, 0.76) ;
+    }
+    footer{
+        background-color: #7b593f;
+        color: rgb(255, 238, 181);
+        text-align: center;
+        padding: 40px 0 40px 0;
+    }
+    .blur{
+        color:rgba(255, 230, 149, 0.87); 
+        padding-top: 10px;
+    }
+    form {
+        background-color: rgba(255, 248, 184, 0.411) ;
+        border: 2px solid orange;
+        border-radius: 15px;
+        margin: 20px 275px 20px 275px;
+        padding: 15px;
+    }
+    form h1{
+        color: rgb(168, 56, 0);
+        margin-bottom: 10px;
+    }
+    form label {
+        margin-top: 20px;
+        margin-bottom: 20px;
+        font-weight: bold;
+        color:rgb(214, 71, 0) ;
+    }
+    input , textarea {
+        border-radius: 5px;
+        border-color: rgb(255, 193, 132);
+        font-family: 'Times New Roman', Times, serif;
+        margin-top: 5px;
+        margin-bottom: 15px;
+        width: 100%;
+        height: 30px;
+    }
+    input [submit]{
+        background-color: rgb(255, 98, 40);
+        color: white;
+        text-align: right;
+    }
+</style>
+<body>
+    <header>
+        <h1>☕ Quán Cà Phê Sáng ☕</h1>
+        <p>Nơi bắt đầu ngày mới với hương vị đậm đà</p>
+        <h3>Xem thực đơn</h3>
+    </header>
+    <div class="introduce">
+        <div class="cfb">
+            <h2>Cà Phê Đen Đá</h2>
+            <p>Được pha chế từ những hạt cà phê Robusta thượng hạng, rang vừa tới để giữ trọn vị đắng đặc trưng hòa quyện cùng chút ngọt tự nhiên. Đá mát lạnh giúp 
+            cân bằng hoàn hảo, mang đến năng lượng tràn đầy cho cả ngày dài.</p>
+            <p class="special1">⭐ <strong>Đặc biệt:</strong> Miễn phí thêm shot espresso cho khách hàng đến trước 8h sáng!</p>
+        </div>
+        <div class="bxsg">
+            <h2>Bạc Xỉu Sài Gòn</h2>
+            <p>Sự kết hợp hoàn hảo giữa cà phê phin truyền thống và sữa đặc ngọt ngào.
+                Bạc xỉu của chúng tôi có tỷ lệ 7 phần sữa, 3 phần cà phê - đúng chuẩn Sài gòn xưa, mang lại vị ngọt dịu nhẹ nhàng tan trên đầu lưỡi.
+            </p>
+            <p class="special2">⭐ <strong>Đặc biệt:</strong> Được pha với sữa tươi Đà Lạt cho hương vị béo ngậy tự nhiên!</p>
+        </div>
+    </div>
+    <h1 class="title">📝 Thực Đơn & Giá Cả</h1>
+    <table cellspacing = "0">
+        <tbody>
+            <tr>
+                <th>Món</th>
+                <th>Mô tả</th>
+                <th>Giá</th>
+            </tr>
+            <tr class="ngang">
+                    <td>☕ Cà phê đen</td>
+                    <td>Cà phê phin truyền thống, đậm đà</td>
+                    <td class="price">25.000đ</td>
+            </tr>
+            <tr class="ngang">
+                    <td>🥛 Bạc xỉu</td>
+                    <td>Cà phê sữa ngọt dịu, chuẩn vị Sài Gòn</td>
+                    <td class="price">30.000đ</td>
+                
+            </tr>
+            <tr class="ngang">
+                    <td>🧊 Cà phê sữa dừa</td>
+                    <td>Món đặc biệt, sữa dừa thơm béo</td>
+                    <td class="price">35.000đ</td>
+            </tr>
+            <tr class="ngang">
+                    <td>🍞 Bánh mì pate</td>
+                    <td>Bánh mì giòn rụm, pate tự làm</td>
+                    <td class="price">20.000đ</td>
+            </tr>
+            <tr class="ngang">
+                    <td>🥐 Croissant bơ</td>
+                    <td>Bánh croissant Pháp xốp mềm</td>
+                    <td class="price">35.000đ</td>
+            </tr>
+    </table>
+    <h3 class="lone">
+        Cà phê không chỉ là thức uống, mà là một phần của văn hóa, là khoảng khắc tĩnh lẵng giữa cuộc sống vội vã.
+    </h3>
+    <form action="">
+        <h1>📝 Đặt bàn trước</h1>
+        <p>Điền thông tin để đặt chỗ và nhận ưu đãi 10% cho lần đầu ghé quán!</p>
+        <label for="name">Họ tên*</label><br>
+        <input type="text" id="name" name="name" placeholder="Ví dụ: Nguyễn Văn A" required><br>
+        <label for="email">Email*</label><br>
+        <input type="email" id="email" name="email" placeholder="email@example.com" required><br>
+        <label for="phone">Số điện thoại*</label><br>
+        <input type="tel" id="phone" name="phone" placeholder="09xx xxx xxx" required><br>
+        <label for="note">Ghi chú đặc biệt</label><br>
+        <textarea id="note" name="note" rows="4" cols="50" placeholder="Ví dụ: Muốn ngồi cần cửa sổ, có ổ cắm điện..."></textarea><br>
+        <input type="submit" value="Đặt bàn ngay" >
+    </form>
+    <div class="hotline">
+        <div class="title2">
+            <h1>📞 Liên hệ với chúng tôi</h1>
+            <p>Hãy ghé thăm hoặc liên hệ để biết thêm thông tin về menu và chương trình ưu đãi!</p>
+        </div>
+        <p class="cell1">📍 <br>
+           <strong>Địa chỉ:</strong> 123 Phố Cà Phê, Quận Hoàn Kiếm, Hà Nội</p>
+        <p class="cell2">📞 <br>
+            <strong>Hotline:</strong> 0987 654 321</p>
+    </div>
+    <footer>
+        <p>☕ Quán Cà Phê Sáng - Nơi bắt đầu ngày mới tuyệt vời ☕</p>
+        <p class="blur">&copy; 2026 Cafe Sáng. Mọi quyền được bảo lưu.</p>
+    </footer>
+</body>
+</html>
